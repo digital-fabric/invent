@@ -44,12 +44,20 @@ end
 
 def make_live_renderer(path, **opts)
   sections = get_sections(path)
-  ast = Steadfast.quote(binding) {
+  ast = make_renderer_ast(sections, **opts)
+  Steadfast.eval_ast(ast, binding:, translate_backtrace: true)
+end
+
+def make_renderer_ast(sections, **opts)
+  return Steadfast.quote {
+    -> { }
+  } if sections.nil?
+
+  Steadfast.quote(binding) {
     -> {
       unquote sections.map { make_section_renderer(it, **opts) }
     }
   }
-  Steadfast.eval_ast(ast, binding:, translate_backtrace: true)
 end
 
 def make_section_renderer(section, **opts)
