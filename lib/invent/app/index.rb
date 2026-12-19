@@ -32,13 +32,12 @@ node_template = ->(key, value, root = false) {
 }
 
 template = Layout.apply { |tree:|
-  Kernel.puts '*' * 40
-  Kernel.pp tree
-  Kernel.puts
+  div(class: 'header') {
+    h1 "Invent!"
+  }
   div(class: 'content') {
     render node_template, 'root', tree, true
   }
-
 }
 
 def get_directory_tree(dir, root = dir)

@@ -33,6 +33,10 @@ main .content {
       [content-start] minmax(0, 800px) [content-end] 
       4rem [full-end];
   padding-bottom: 8em;
+
+  & > * {
+    grid-column: content;
+  }
 }
 
 section {
