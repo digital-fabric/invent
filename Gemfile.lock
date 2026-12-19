@@ -1,0 +1,122 @@
+PATH
+  remote: ../syntropy
+  specs:
+    syntropy (0.55.1)
+      base64
+      brotli
+      extralite (~> 3.1.3)
+      irb
+      json
+      logger
+      minitest
+      papercraft (~> 3.2.2)
+      uringmachine (~> 1.0.9)
+
+PATH
+  remote: .
+  specs:
+    invent (0.0.1)
+      steadfast (~> 0.10.0)
+      syntax_tree
+      syntropy (~> 0.55.1)
+
+GEM
+  remote: https://gem.coop/
+  specs:
+    base64 (0.3.0)
+    brotli (0.9.3)
+    drb (2.3.0)
+    erb (6.0.7)
+    extralite (3.1.4)
+    io-console (0.9.6)
+    irb (1.19.0)
+      pp (>= 0.6.0)
+      prism (>= 1.3.0)
+      rdoc (>= 4.0.0)
+      reline (>= 0.4.2)
+    json (3.3.1)
+    kramdown (2.5.2)
+      rexml (>= 3.4.4)
+    kramdown-parser-gfm (1.1.0)
+      kramdown (~> 2.0)
+    logger (1.7.0)
+    minitest (6.1.0)
+      drb (~> 2.0)
+      prism (>= 1.5, < 3)
+    papercraft (3.2.2)
+      erb (~> 6.0.1)
+      kramdown (~> 2.5.2)
+      kramdown-parser-gfm (~> 1.1.0)
+      rouge (~> 4.7.0)
+      sirop (~> 1.1.0)
+    pp (0.6.4)
+      prettyprint
+    prettier_print (1.2.1)
+    prettyprint (0.2.1)
+    prism (2.3.0)
+    rake (13.4.2)
+    rbs (4.3.0)
+      logger
+      prism (>= 1.6.0)
+      tsort
+    rdoc (8.1.0)
+      erb
+      prism (>= 1.6.0)
+      rbs (>= 4.0.0)
+      tsort
+    reline (0.8.0)
+      io-console (~> 0.9)
+    rexml (3.4.8)
+    rouge (4.7.0)
+    sirop (1.1.0)
+      prism
+    steadfast (0.10.0)
+    syntax_tree (6.3.0)
+      prettier_print (>= 1.2.0)
+    tsort (0.2.0)
+    uringmachine (1.0.9)
+
+PLATFORMS
+  ruby
+  x86_64-linux
+
+DEPENDENCIES
+  invent!
+  minitest
+  rake
+  syntropy!
+
+CHECKSUMS
+  base64 (0.3.0) sha256=27337aeabad6ffae05c265c450490628ef3ebd4b67be58257393227588f5a97b
+  brotli (0.9.3) sha256=645eb1ebb7b3776ed4f794f636cc21ab0a0923f6f8e87eff2b111e70bbe02607
+  drb (2.3.0) sha256=f9565086a6f73af41499c3ccc051dc5211a8e085816eaae61802105cb42e6118
+  erb (6.0.7) sha256=c5ca6dc25b0ef974a44dc8f59fe847577122483b1968a38dec305c60bf91ee92
+  extralite (3.1.4) sha256=ab81fdfe3f8a7fa2a480ecc323af0448f8440daa9e6b42623f19726c5addd869
+  invent (0.0.1)
+  io-console (0.9.6) sha256=1df4aee1622ab6666cd0a5ae5ad9ccc77bddd32d6c3a325fa452011ef1e4b9c1
+  irb (1.19.0) sha256=55ee56acbdd6c9fe06a2e6909f46a24e5c41f45f16906bab04e8049cf46f1d27
+  json (3.3.1) sha256=004ae4a1c1b110632839e176f9307b9fba95852ec92b27fbfe897e09db94ba04
+  kramdown (2.5.2) sha256=1ba542204c66b6f9111ff00dcc26075b95b220b07f2905d8261740c82f7f02fa
+  kramdown-parser-gfm (1.1.0) sha256=fb39745516427d2988543bf01fc4cf0ab1149476382393e0e9c48592f6581729
+  logger (1.7.0) sha256=196edec7cc44b66cfb40f9755ce11b392f21f7967696af15d274dde7edff0203
+  minitest (6.1.0) sha256=ff373595aa8888631e8a5463986a76b3845346ae6d7fa46e139c1633d418076e
+  papercraft (3.2.2) sha256=da6248e537d12d9b6e2b9f2358f5bc3f165f12f343bc640a8d897c70a1f7e8b6
+  pp (0.6.4) sha256=dfcb0fce700c41456265922884f9fe195d7fbb0674a3578e6c0f69588e82b570
+  prettier_print (1.2.1) sha256=a72838b5f23facff21f90a5423cdcdda19e4271092b41f4ea7f50b83929e6ff9
+  prettyprint (0.2.1) sha256=d555d57ea6d7cf001d4774b693546a6bd88bec1e778ddffb5c60b68ceec4b7d4
+  prism (2.3.0) sha256=1a12f07cfc8627ae13036759d3b02347752badaadd596a2e98b88d12f38d3ad3
+  rake (13.4.2) sha256=cb825b2bd5f1f8e91ca37bddb4b9aaf345551b4731da62949be002fa89283701
+  rbs (4.3.0) sha256=b8d2b93b10b13599251ffc47545773b10856ca42be83b1339c743e28ed4c9ee0
+  rdoc (8.1.0) sha256=befc37880a5cfd36dcb176c748b5fd5ee39dd3536a75e81824e4972ce230f60a
+  reline (0.8.0) sha256=20788797551cb692dfb7a6b7e2b7e4de8560f31ba96c13582b359c5851f59837
+  rexml (3.4.8) sha256=bea035564803d2b68ec88d389c0adfc04f425ce1367b10e50b6eda70622ad5ee
+  rouge (4.7.0) sha256=dba5896715c0325c362e895460a6d350803dbf6427454f49a47500f3193ea739
+  sirop (1.1.0) sha256=59baaced66aa70c17522c6b2069836dc106106df70233555ad730c57508fb276
+  steadfast (0.10.0) sha256=1c3bad892819e8936e6eb71dd58864079c03191785c458c1bab1094c24717176
+  syntax_tree (6.3.0) sha256=56e25a9692c798ec94c5442fe94c5e94af76bef91edc8bb02052cbdecf35f13d
+  syntropy (0.55.1)
+  tsort (0.2.0) sha256=9650a793f6859a43b6641671278f79cfead60ac714148aabe4e3f0060480089f
+  uringmachine (1.0.9) sha256=d26ad6772aaf70baccf274c1e112bb715353b4ef32c9649ad7f02abe6c0294b2
+
+BUNDLED WITH
+  4.1.1
