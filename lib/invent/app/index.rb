@@ -1,7 +1,7 @@
 Layout = import '/_layout/default'
 
 node_template = ->(key, value, root = false) {
-  if root#!no_summary
+  if root
     ul {
       value.each { |k, v|
         li {
@@ -11,7 +11,7 @@ node_template = ->(key, value, root = false) {
     }
   elsif value.is_a?(String)
     a(key, href: File.join('/files', value))
-  else  
+  else
     details(open: true) {
       summary {
         value.is_a?(String) ?

@@ -28,9 +28,9 @@ main .header {
 
 main .content {
   display: grid;
-  grid-template-columns: 
+  grid-template-columns:
       [full-start] 4rem
-      [content-start] minmax(0, 800px) [content-end] 
+      [content-start] minmax(0, 800px) [content-end]
       4rem [full-end];
   padding-bottom: 8em;
 
@@ -78,7 +78,7 @@ section {
 
 .code-extra {
   position: absolute;
-  top: 1em;
+  top: 0.7em;
   right: 0;
   overflow: hidden;
   opacity: 0;
@@ -137,11 +137,11 @@ section {
         transform: translate(-50%, -20%) rotate(-45deg);
         transition: transform 0.15s ease;
       }
-      
+
       &:checked::before {
         transform: translate(-20%, -20%) rotate(45deg);
       }
-      
+
       &:focus-visible {
         outline: 2px solid currentColor;
         outline-offset: 2px;
@@ -181,9 +181,9 @@ section {
 @media (max-width: 600px) {
   main .content {
     /* Slightly tighter side gutters on small phones */
-    grid-template-columns: 
-      [full-start] minmax(1rem, 1fr) 
-      [content-start] minmax(0, 100%) [content-end] 
+    grid-template-columns:
+      [full-start] minmax(1rem, 1fr)
+      [content-start] minmax(0, 100%) [content-end]
       minmax(1rem, 1fr) [full-end];
   }
 

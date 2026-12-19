@@ -37,7 +37,7 @@ parser = OptionParser.new do |o|
 #   o.on('-H', '--hot-reload', 'Hot-reload changed files') do
 #     env[:watch_files] = true
 #   end
-# 
+#
 #   o.on('-s', '--silent', 'Silent mode') do
 #     env[:banner] = env[:logger] = nil
 #   end
