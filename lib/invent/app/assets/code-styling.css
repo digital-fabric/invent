@@ -1,7 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Fira+Mono:wght@400;500;700&display=swap");
-
 pre {
-  font-family: Fira Mono,monospace;
   margin: 0;
 }
 
@@ -24,7 +21,7 @@ div.highlight {
 } /* Error */
 .highlight .k {
   color: #008000;
-  font-weight: bold;
+  /*font-weight: bold;*/
 } /* Keyword */
 .highlight .o {
   color: #666666;
@@ -63,7 +60,7 @@ div.highlight {
 } /* Generic.Error */
 .highlight .gh {
   color: #000080;
-  font-weight: bold;
+  /*font-weight: bold;*/
 } /* Generic.Heading */
 .highlight .gi {
   color: #00a000;
@@ -87,22 +84,22 @@ div.highlight {
 } /* Generic.Traceback */
 .highlight .kc {
   color: #008000;
-  font-weight: bold;
+  /*font-weight: bold;*/
 } /* Keyword.Constant */
 .highlight .kd {
   color: #008000;
-  font-weight: bold;
+  /*font-weight: bold;*/
 } /* Keyword.Declaration */
 .highlight .kn {
   color: #008000;
-  font-weight: bold;
+  /*font-weight: bold;*/
 } /* Keyword.Namespace */
 .highlight .kp {
   color: #008000;
 } /* Keyword.Pseudo */
 .highlight .kr {
   color: #008000;
-  font-weight: bold;
+  /*font-weight: bold;*/
 } /* Keyword.Reserved */
 .highlight .kt {
   color: #b00040;
@@ -121,7 +118,7 @@ div.highlight {
 } /* Name.Builtin */
 .highlight .nc {
   color: #0000ff;
-  font-weight: bold;
+  /*font-weight: bold;*/
 } /* Name.Class */
 .highlight .no {
   color: #880000;
@@ -131,11 +128,11 @@ div.highlight {
 } /* Name.Decorator */
 .highlight .ni {
   color: #999999;
-  font-weight: bold;
+  /*font-weight: bold;*/
 } /* Name.Entity */
 .highlight .ne {
   color: #d2413a;
-  font-weight: bold;
+  /*font-weight: bold;*/
 } /* Name.Exception */
 .highlight .nf {
   color: #0000ff;
@@ -145,18 +142,18 @@ div.highlight {
 } /* Name.Label */
 .highlight .nn {
   color: #0000ff;
-  font-weight: bold;
+  /*font-weight: bold;*/
 } /* Name.Namespace */
 .highlight .nt {
   color: #008000;
-  font-weight: bold;
+  /*font-weight: bold;*/
 } /* Name.Tag */
 .highlight .nv {
   color: #19177c;
 } /* Name.Variable */
 .highlight .ow {
   color: #aa22ff;
-  font-weight: bold;
+  /*font-weight: bold;*/
 } /* Operator.Word */
 .highlight .w {
   color: #bbbbbb;
@@ -197,14 +194,14 @@ div.highlight {
 } /* Literal.String.Double */
 .highlight .se {
   color: #bb6622;
-  font-weight: bold;
+  /*font-weight: bold;*/
 } /* Literal.String.Escape */
 .highlight .sh {
   color: #ba2121;
 } /* Literal.String.Heredoc */
 .highlight .si {
   color: #bb6688;
-  font-weight: bold;
+  /*font-weight: bold;*/
 } /* Literal.String.Interpol */
 .highlight .sx {
   color: #008000;

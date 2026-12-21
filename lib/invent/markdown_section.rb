@@ -9,8 +9,10 @@ module Invent
     end
 
     def <<(comment)
-      slc = comment.slice
-      @lines << slc.gsub(/^#( )?/, '')
+      text = comment.slice
+      return if text == '# frozen_string_literal: true'
+
+      @lines << text.gsub(/^#( )?/, '')
     end
 
     def markdown

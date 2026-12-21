@@ -33,7 +33,7 @@ module Invent
     end
 
     def make_section_ast(section, ctx, **)
-      klass = section.is_a?(MarkdownSection) ? 'md' : 'code'
+      klass = section.is_a?(MarkdownSection) ? 'markdown' : 'code'
       Steadfast.quote(binding) {
         section(id: unquote(section.id), class: unquote(klass)) {
           unquote {
@@ -62,15 +62,15 @@ module Invent
       loc = section.location
       href = "zed://file#{loc}"
       Steadfast.quote(binding) {
-        div(class: 'code-content') {
-          div(class: 'code-extra') {
-            span(class: 'copy-btn', title: 'Copy') {
-              unquote(svg_icon_copy)
-            }
-            a(href: unquote(href), title: 'Go to source file') {
-              unquote(svg_icon_jump_to_src)
-            }
+        div(class: 'code-controls') {
+          span(class: 'copy-btn', title: 'Copy') {
+            unquote(svg_icon_copy)
           }
+          a(href: unquote(href), title: 'Go to source file') {
+            unquote(svg_icon_jump_to_src)
+          }
+        }
+        div(class: 'code-content') {
           unquote(code_block_ast(section.source_code))
         }
         div(class: 'eval-content') {

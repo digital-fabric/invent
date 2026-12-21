@@ -42,6 +42,7 @@ main .content {
 section {
   grid-column: content;
   display: block;
+  position: relative;
 
   /*margin-inline: 2em;*/
 
@@ -52,12 +53,16 @@ section {
     grid-template-columns: subgrid;
 
     .code-content {
+      font-family: "Fira Mono", monospace;
       background-color: #eee;
       grid-column: full;
       display: grid;
       grid-template-columns: subgrid;
       padding-block: 1em;
 
+      pre, code {
+        font-family: "Fira Mono", monospace;
+      }
       & > * {
         grid-column: content;
       }
@@ -69,17 +74,22 @@ section {
       font-size: 85%;
     }
   }
+
+  &.markdown {
+    pre, code {
+      font-family: "Fira Mono", monospace;
+    }
+  }
 }
 
 .code-content {
-  position: relative;
   overflow-x: auto;
 }
 
-.code-extra {
+.code-controls {
   position: absolute;
   top: 0.7em;
-  right: 0;
+  right: 1em;
   overflow: hidden;
   opacity: 0;
   z-index: 2;
@@ -97,8 +107,8 @@ section {
   }
 }
 
-.code-content:hover .code-extra {
-  opacity: 1;
+section.code:hover .code-controls {
+  opacity: 0.9;
 }
 
 .eval-content {

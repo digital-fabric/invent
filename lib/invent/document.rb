@@ -26,6 +26,7 @@ module Invent
     def get_statements_ast(path)
       opts = {
         raise_error: true,
+        frozen_string_literal: true,
         attach_comments: true,
         filepath: path
       }

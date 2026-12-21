@@ -7,7 +7,7 @@ module Invent
     def eval_section(section, binding)
       ast = section.ast
       begin
-        Steadfast.eval_ast(ast, binding:, translate_backtrace: true)
+        Steadfast.eval_ast(ast, binding:, translate_backtrace: :top_level)
       rescue => e
         e
       end
