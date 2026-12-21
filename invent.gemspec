@@ -22,7 +22,7 @@ Gem::Specification.new do |s|
   s.executables = ['invent']
 
   s.add_dependency 'syntropy',  '~>0.56.0'
-  s.add_dependency 'steadfast',  '~>0.10.0'
+  s.add_dependency 'steadfast',  '~>0.11.0'
   s.add_dependency 'syntax_tree'
 
   s.add_development_dependency 'rake'
