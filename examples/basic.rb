@@ -4,4 +4,6 @@
 
 # Some *more* Markdown
 
-2 + 2
+2 + 3
+
+Invent.html "<h1>foo</h1>"
