@@ -11,6 +11,8 @@ require 'invent/render'
 require 'invent/viewers'
 
 module Invent
+  extend self
+
   def html(html = nil, &block)
     html ? HTML.new(html) : HTML.new(block)
   end
