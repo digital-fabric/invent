@@ -5,6 +5,7 @@ require 'digest/sha2'
 module Invent
   class MarkdownSection
     def initialize
+      @last_loc = nil
       @lines = []
     end
 
@@ -12,7 +13,12 @@ module Invent
       text = comment.slice
       return if text == '# frozen_string_literal: true'
 
-      @lines << text.gsub(/^#( )?/, '')
+      text = text.gsub(/^#( )?/, '')
+      if @last_loc && comment.location.start_line > @last_loc.end_line + 1
+        text = "\n\n#{text}"
+      end
+      @last_loc = comment.location
+      @lines << text
     end
 
     def markdown
