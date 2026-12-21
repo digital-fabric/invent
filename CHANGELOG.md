@@ -1,3 +1,11 @@
+# 2026-12-21 0.1.0
+
+- Update Syntropy
+- More examples
+- Fix `Invent.html`, `Invent.markdown` methods
+- Update document on save using HTML patching with Datastar
+- Refactor code into lib code
+
 # 2026-12-19 0.0.2
 
 - Add more info in README
