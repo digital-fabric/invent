@@ -5,7 +5,7 @@ alternative to the familiar IRB REPL, and Interactive programming for Ruby.
 Invent takes Ruby files and renders them as you edit them, providing you with
 instant feedback as you explore your code and try stuff out.
 
-## Why Invent
+## Why Invent?
 
 When you have an idea for some piece of software you want to build, and you want
 to try stuff out, the classic tool for that is IRB. IRB is a REPL that lets you enter little snippets of Ruby, and try them out. While IRB has greatly improved in the last few years, especially with regards to editing Ruby code in the REPL, it's still a substantially inferior experience compared to any modern editor.
@@ -45,3 +45,11 @@ Otherwise, you can pass the target directory as an argument to `invent`:
 ```bash
 invent my-files
 ```
+
+# Roadmap
+
+- Smart caching for sections: avoid re'evaluating code that hasn't changed,
+  avoid rendering sections that have not changed
+- More viewers: tables, charts
+- CLI for rendering to static HTML files
+- Tests!
