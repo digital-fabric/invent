@@ -21,7 +21,7 @@ Gem::Specification.new do |s|
   s.required_ruby_version = '>= 4.0'
   s.executables = ['invent']
 
-  s.add_dependency 'syntropy',  '~>0.55.1'
+  s.add_dependency 'syntropy',  '~>0.56.0'
   s.add_dependency 'steadfast',  '~>0.10.0'
   s.add_dependency 'syntax_tree'
 
