@@ -34,12 +34,12 @@ template = Layout.apply { |info:|
 #         textarea.remove();
 #       }
 #     }
-# 
+#
 #     document.addEventListener('click', async (event) => {
 #       const button = event.target.closest('.copy-btn');
 #       console.log('button', button);
 #       if (!button) return;
-# 
+#
 #       const text = button.parentElement.parentElement.textContent;
 #       console.log('text', button);
 #       await inventCopyTextToClipboard(text);
@@ -101,7 +101,7 @@ export ->(req) {
     html = Papercraft.html(template, info:)
     t1 = Time.now
     puts "* render elapsed: #{t1 - t0}"
-    
+
     req.respond_html(html)
   end
 }

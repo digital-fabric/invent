@@ -5,7 +5,7 @@
 # Generating HTML using Ruby is great. You just write Ruby, and you can mix HTML
 # tags and arbitrary template logic very easily. Let's see how we can build a
 # DSL for generating HTML using Steadfast.
-# 
+#
 # Suppose we have the following template:
 
 template = ->(msg) {
@@ -74,7 +74,7 @@ Steadfast.quote(binding) {
 # `unquote` will have access to the local variable `str`. In essence, we've
 # created a code template, were we can inject different expressions and values
 # in order to create custom pieces of code.
-# 
+#
 # Let's turn our attention now to `Steadfast.rewrite`, which lets us create
 # modified copies of ASTs (Prism ASTs are considered immutable and should not be
 # modified in place.) We call `Steadfast.rewrite` with a block, which will be
@@ -174,7 +174,7 @@ Steadfast.rewrite(ast) { |n, &rewrite_block|
 # necessary. There are two places where we have to flush the buffer: when
 # executing any code that's not HTML tags (such as control flow), and whenver we
 # need to emit a dynamic value. Otherwise, all of those literal strings - we can
-# buffer them, and only emit them we need to flush the buffer: 
+# buffer them, and only emit them we need to flush the buffer:
 
 def emit_html_tag(tmp_buffer, statements, node, rewrite_block)
   tag = node.name

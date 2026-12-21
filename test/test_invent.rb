@@ -38,10 +38,10 @@ class InventTest < Minitest::Test
     sections = Invent::Document.get_sections(path)
 
     b = Object.new.instance_eval { binding }
-    
+
     v = Invent::Evaluate.eval_section(sections[1], b)
     assert_equal 2, v
-    
+
     v = Invent::Evaluate.eval_section(sections[3], b)
     assert_equal 4, v
   end
@@ -52,11 +52,11 @@ class InventTest < Minitest::Test
     assert_equal 2, sections.size
 
     b = Object.new.instance_eval { binding }
-    
+
     v = Invent::Evaluate.eval_section(sections[0], b)
     assert_equal 1, v
-    
+
     v = Invent::Evaluate.eval_section(sections[1], b)
     assert_equal 3, v
-  end    
+  end
 end
